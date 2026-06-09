@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bryson - Temperature Conversion</string>
+    <string name="title_text">Temperature Converter</string>
+    <string name="hint_temp">Enter Temperature</string>
+    <string name="to_celsius">Fahrenheit to Celsius</string>
+    <string name="to_fahrenheit">Celsius to Fahrenheit</string>
+    <string name="convert_button">Convert</string>
+    <string name="result_label">Converted Value: </string>
+    <string name="out_of_range">Value is outside the allowed range!</string>
+</resources>
